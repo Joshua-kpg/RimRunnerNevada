@@ -1,4 +1,78 @@
 {
  "about": "RimRunnerNevada 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "17c618ff-4d68-4bda-b3cf-5c38397d64e8": {
+   "awayMp": "03c125d3-5255-4e5d-8991-5e543fe741d2",
+   "awayScore": 81,
+   "date": "2026-11-27",
+   "forfeit": false,
+   "homeMp": "5d1ddaa7-6536-4b12-b2c3-ab0e17ac7df7",
+   "homeScore": 62,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "66258de3-3caf-4690-a765-8e5072a3c116": {
+   "awayMp": "8b9c9bd7-3617-4dbb-804c-f09ee621f0ea",
+   "awayScore": 48,
+   "date": "2026-11-27",
+   "forfeit": false,
+   "homeMp": "229cf8e5-737c-418e-8f4e-f3ac3d566af4",
+   "homeScore": 93,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "67b881d3-c27e-43e2-861f-b435ece9334b": {
+   "awayMp": "604992cb-bed4-477c-8692-a341a3f8aa1d",
+   "awayScore": 52,
+   "date": "2026-11-27",
+   "forfeit": false,
+   "homeMp": "9dc04c54-8c9d-4b30-a1d2-fcc167363342",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "84a2f86e-ec73-4f37-9e2d-89fceefe8416": {
+   "awayMp": "d80660c4-c17b-4855-a77e-0440b0812a03",
+   "awayScore": 67,
+   "date": "2026-11-27",
+   "forfeit": false,
+   "gameId": "nv26-0001",
+   "homeMp": "2037e5c9-b717-4741-a13b-8e14b588c266",
+   "homeScore": 53,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "a4067985-5467-4dad-9341-5406e2962e51": {
+   "awayMp": "b6e1f3f8-f345-4829-80a4-0653a9a36a1d",
+   "awayScore": 46,
+   "date": "2026-11-27",
+   "forfeit": false,
+   "homeMp": "87d5b812-bcf3-498e-b99a-51ea86b11c01",
+   "homeScore": 75,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "c731352d-f27a-4cb1-998d-1381d52a9642": {
+   "awayMp": "3f780249-6d3c-4179-b88c-a0d085851bf3",
+   "awayScore": 43,
+   "date": "2026-11-27",
+   "forfeit": false,
+   "homeMp": "43661967-79db-4b48-8bcf-33c953df8aa8",
+   "homeScore": 92,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  }
+ }
 }
