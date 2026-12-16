@@ -1502,6 +1502,21 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "4893103c-d528-46ae-9abe-5d3a2a3f5645": {
+   "awayMp": "53cc143e-709c-47dd-98ad-0e271beb4803",
+   "awayScore": 46,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "nv26-x185",
+   "gameType": "conference",
+   "homeMp": "3159d36e-d4d1-40bd-b0bb-f1f93c02e407",
+   "homeScore": 81,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "492ef645-9241-4f41-a139-9a88250c60a6": {
    "awayMp": "71f532d2-9aae-4114-b75d-53227b99ed3b",
    "awayScore": 35,
