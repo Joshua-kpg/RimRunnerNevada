@@ -3399,6 +3399,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "9f5fb6b4-4e62-4789-8652-7bff76f28396": {
+   "awayMp": "2f2bb34e-16c3-4d49-903f-0e15f9545fc1",
+   "awayScore": 62,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "gameId": "nv26-0126",
+   "homeMp": "8b3f44c2-5cb9-461d-b285-fdaf00528601",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "a09abbde-4ee2-464d-8f1b-e4f5cd868d2e": {
    "awayMp": "dc613ff7-a594-433c-afc7-fa68e4dcc67f",
    "awayScore": 42,
