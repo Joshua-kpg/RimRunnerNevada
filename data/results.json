@@ -479,6 +479,18 @@
    "verified": true,
    "winner": "home"
   },
+  "12ecd70d-fed6-4d32-981e-363dca43fdce": {
+   "awayMp": "277864b4-c9fb-45ad-8ab1-531efe9d18dd",
+   "awayScore": 41,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "homeMp": "4d777921-58e1-466a-ba08-726a830e367c",
+   "homeScore": 45,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "12fe5cf0-5304-4ca8-bc0f-ca575efafaf4": {
    "awayMp": "91445e99-c945-46a5-ac5f-22afa5d9cf0e",
    "awayScore": 68,
@@ -496,7 +508,7 @@
   },
   "130dc276-76ac-4142-9e40-c20ad73e936e": {
    "awayMp": "903df411-51b6-48ef-ac3d-966cad44b1ef",
-   "awayScore": 37,
+   "awayScore": 35,
    "date": "2026-12-18",
    "forfeit": false,
    "gameId": "nv26-0131",
@@ -1017,6 +1029,19 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "home"
+  },
+  "2905f32c-dae3-4b3d-9497-fd15d664854f": {
+   "awayMp": "397ae248-9d9c-4a4f-be19-1e38f31e92fa",
+   "awayScore": 34,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "nv26-0132",
+   "homeMp": "a262130d-be2e-4122-8d26-d9e5c43b0499",
+   "homeScore": 50,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
    "winner": "home"
   },
   "29859c41-348f-4306-a66e-5191faca329d": {
@@ -2599,6 +2624,19 @@
    "gameId": "nv26-0049",
    "homeMp": "46602f92-f4ad-487e-be8f-85a20c6cb5f9",
    "homeScore": 63,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "71c162c5-597e-47fb-ac69-6c152bfb62bc": {
+   "awayMp": "5a095423-398b-4875-b4c1-c16952858410",
+   "awayScore": 61,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "gameId": "nv26-0134",
+   "homeMp": "3e96bb5d-954a-44eb-943d-dc39000479a0",
+   "homeScore": 69,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -4315,6 +4353,18 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "b6f13fe0-c34d-45c1-a2b4-f25bad43e5f2": {
+   "awayMp": "2e0ba0b0-3439-4677-b55e-3d948213547d",
+   "awayScore": 62,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "homeMp": "e69e7bbc-8099-4f7e-80f8-1b4c3673689e",
+   "homeScore": 66,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "b70bc5ec-2790-4c82-b495-86bd6f42a0e7": {
    "awayMp": "277864b4-c9fb-45ad-8ab1-531efe9d18dd",
    "awayScore": 41,
@@ -4556,16 +4606,16 @@
    "winner": "home"
   },
   "bd902746-69a3-4d5b-a1ae-2c0203671841": {
-   "awayMp": "b20ff76b-498c-411b-9973-6d105d3dee33",
-   "awayScore": 46,
+   "awayMp": "eec89945-146a-46b9-ab48-29f7550875f2",
+   "awayScore": 66,
    "date": "2026-12-18",
    "forfeit": false,
-   "homeMp": "eec89945-146a-46b9-ab48-29f7550875f2",
-   "homeScore": 66,
+   "homeMp": "b20ff76b-498c-411b-9973-6d105d3dee33",
+   "homeScore": 46,
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
-   "winner": "home"
+   "winner": "away"
   },
   "be0b9460-3b41-4134-bf53-4452de890699": {
    "awayMp": "1f013af1-f373-492f-bcd4-c4743bf1a264",
@@ -4627,6 +4677,18 @@
    "forfeit": false,
    "homeMp": "91445eaa-da78-4a12-8d30-2413424398a3",
    "homeScore": 46,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "c1cdcd55-a0aa-4453-8ba7-3a289292393a": {
+   "awayMp": "8b9c9bd7-3617-4dbb-804c-f09ee621f0ea",
+   "awayScore": 72,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "homeMp": "d978f4b8-b8f1-4a7f-87f6-6962ba606344",
+   "homeScore": 56,
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
@@ -5255,6 +5317,18 @@
    "source": "scores-page",
    "state": "applied",
    "verified": true,
+   "winner": "home"
+  },
+  "dd819ca9-7b5d-4cf4-b4c1-37ad3514416c": {
+   "awayMp": "be91941f-cffe-4891-8de1-7652ae9d89b3",
+   "awayScore": 49,
+   "date": "2026-12-18",
+   "forfeit": false,
+   "homeMp": "09ea185f-c83c-498e-8b94-568dfd032099",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "home"
   },
   "dd8d32f6-634b-42c1-be35-6f65e3475145": {
